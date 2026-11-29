@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<meta name="color-scheme" content="light dark">
+<title>Vulnerability disclosure policy</title>
+<link rel="icon" href="../assets/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/site.css">
+<!-- Template for the pages made from docs/pilot/../compliance/vulnerability-policy.md by tools/publish_product.py: edit the .md, not the published page. -->
+</head>
+<body>
+<header class="top">
+<div class="wrap">
+<a class="brand" href="../">
+<svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="14" class="f-acc"/><path d="M14 40c4-12 14-19 26-17l6-6 2 9c2 3 2 7 0 10-4 8-15 11-26 8l-8 6z" class="f-on"/><circle cx="43" cy="27" r="2.2" class="f-acc"/></svg>
+CoolfinchAC</a>
+<a class="cta" href="../#contact">Contact</a>
+</div>
+</header>
+<main class="wrap">
+<article class="doc">
+<h1>Vulnerability disclosure policy</h1>
+<p class="date"><em>CoolfinchAC · effective 1 January 2027 · to publish at coolfinchac.github.io/security and linked from <code>security.txt</code></em></p>
+<p>We want CoolfinchAC relays to be safe. If you think you've found a security problem in our product, please tell us. This page says how, and what you can expect from us.</p>
+<h2 id="what-this-covers">What this covers</h2>
+<ul>
+<li>The CoolfinchAC relay and its firmware: Wi-Fi, the local web page, Bluetooth, updates, the setup hotspot.</li>
+<li>The CoolfinchAC app at coolfinchac.pages.dev, including automation links (<code>/a/…</code>).</li>
+<li>Our firmware update files (coolfinchac.pages.dev/update and coolfinchac.github.io/update).</li>
+</ul>
+<p>Not covered, please report these to their owners: Daikin's wall controller and Madoka app; our cloud providers (EMQX, Cloudflare, GitHub); your phone's browser or operating system. If you're not sure, write to us anyway.</p>
+<h2 id="how-to-report">How to report</h2>
+<p>Email <strong>CoolfinchAC@gmail.com</strong> with the subject "Security". Please include:</p>
+<ul>
+<li>what you found, and what an attacker could do with it;</li>
+<li>the firmware version (app: Info tab) and the board, if you know them;</li>
+<li>the steps to reproduce it, or a proof of concept;</li>
+<li>whether you'd like to be credited, and under what name.</li>
+</ul>
+<p>Please don't put other people's data in your report. Don't send logs from someone else's home.</p>
+<h2 id="what-we-promise">What we promise</h2>
+<ul>
+<li>We <strong>confirm receipt within 5 working days</strong>.</li>
+<li>Within 10 working days we tell you whether we can reproduce it and how serious we think it is.</li>
+<li>We keep you informed at least every 30 days until it is fixed.</li>
+<li>We fix confirmed problems as fast as we can, and ship the fix to every supported relay as a free update. Relays install updates automatically by default.</li>
+<li>When the fix is out, we publish a security advisory (what was affected, the impact, how serious it was, the fixed version) and credit you if you wish.</li>
+<li>We report actively exploited vulnerabilities to the EU authorities as the Cyber Resilience Act requires, and we tell customers when they need to do something.</li>
+</ul>
+<h2 id="what-we-ask-of-you">What we ask of you</h2>
+<ul>
+<li>Give us reasonable time to fix the problem before you publish it. We suggest <strong>90 days</strong> from your report, or the release of the fix if that comes sooner. If we need longer we'll explain why, and we won't ask for an open-ended delay.</li>
+<li>Test only on relays and accounts that are yours, or that you have the owner's permission to test.</li>
+<li>Don't access, change or delete other people's data. Don't disrupt our services or other customers' relays (no denial-of-service tests against coolfinchac.pages.dev or our message broker). Don't use social engineering or physical attacks against our staff or customers.</li>
+</ul>
+<h2 id="safe-harbour">Safe harbour</h2>
+<p>If you act in good faith and follow this policy, we won't take legal action against you for your research, and we'll say so if someone else asks. If in doubt, ask us first.</p>
+<h2 id="contact">Contact</h2>
+<p>CoolfinchAC, contact: CoolfinchAC@gmail.com · CoolfinchAC@gmail.com · coolfinchac.github.io</p>
+</article>
+</main>
+<footer>
+<div class="wrap">
+<nav aria-label="Legal and support">
+<a href="../">Home</a><a href="../privacy/">Privacy notice</a><a href="../support/">Support promise</a><a href="mailto:CoolfinchAC@gmail.com">CoolfinchAC@gmail.com</a>
+</nav>
+<p class="disclaimer">CoolfinchAC is not made by, endorsed by or affiliated with Daikin. Daikin and Madoka are trademarks of Daikin Industries, Ltd., used here only to describe compatibility.</p>
+<p>© CoolfinchAC, contact: CoolfinchAC@gmail.com</p>
+</div>
+</footer>
+</body>
+</html>
