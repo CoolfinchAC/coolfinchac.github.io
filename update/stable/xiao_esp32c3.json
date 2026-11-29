@@ -1,11 +1,11 @@
 {
  "fw_id": "xiao_esp32c3",
- "version": "1.14.6",
- "size": 1691200,
- "sha256": "8982dfa88b012643bd483d001c454b6b4087295556426a8ceb074eaefa3c6aa4",
- "sig": "3045022070d7e43c2cc9bc37a099518b0d28444d8eb368939546443ed8578fc224ffb053022100fdf7015ae2c4f8bb9bad057a8e89d5abefd94a2e97fe4cbe8aa3635533de80ec",
- "url": "bin/madoka-xiao_esp32c3-1.14.6.bin",
+ "version": "1.15.0",
+ "size": 1718016,
+ "sha256": "d5983b4a255cccae0cba04f9e4a4f8e0107853e38a798dbd7034eb4d7c75ea7b",
+ "sig": "304402202b26e26c286b4925312b09062e48cac1279f11cc4ac9ea60009cca5917e78a940220074c5191e9e0d3ad08b90461b14547ce3dde486f5e33593c9567c5c99dd3a8d1",
+ "url": "bin/madoka-xiao_esp32c3-1.15.0.bin",
  "rollout": 100,
- "notes": "The app now adapts to landscape phones, tablets and desktop browsers.",
- "notes_sig": "3046022100e4f4c03c687553b4c40c4e636d64648066f026cfba0705b0cd98f580aa19247d022100f5da01c52a9a354a7b559ca8d7b1ca496e8600f08e83df6a80544c37ab4b885f"
+ "notes": "Updates survive power cuts, the cloud works without the internet clock, and phone links work on one phone only.",
+ "notes_sig": "304502202de15ccdeec2c43a61689bad0841e336032719221d7040761fa785d7e17980900221008b128906d65b84b69db5c6021ff21beebed8027d5af75ccd967f6ff1963e5a71"
 }
