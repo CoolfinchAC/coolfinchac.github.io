@@ -1,11 +1,11 @@
 {
  "fw_id": "supermini_esp32c3",
- "version": "1.15.0",
- "size": 1727840,
- "sha256": "931b4b700a2939bfda36d8c4143a9d8c96673763a4631c7f018c5bb7a8e8b5b6",
- "sig": "3045022052ced56d26b5427c38e53072ac99b9bb86e734b00296f47be3a09d59c3618e3c0221008918e6c6ed9927ad1094b7d6a26fb010c538c10ed9641789cf68f9ffa4700ad0",
- "url": "bin/madoka-supermini_esp32c3-1.15.0.bin",
- "rollout": 100,
- "notes": "Updates survive power cuts, the cloud works without the internet clock, and phone links work on one phone only.",
- "notes_sig": "3045022100b5c5a00921c9bced0f85182ee96c280ee4dc5ba9e43997eaf665e0e21bc717870220200c540db2087a5595321c99a6767b1be741e103204f1215097424fe5f93a81d"
+ "version": "1.16.0",
+ "size": 1709200,
+ "sha256": "d152d0d76f6a2502acb68385d18946c6a2fdf01f2b389534f98182b73545f2de",
+ "sig": "30440220274688a3d1124fc375d524943095a83a10a48a640754a5b3c5a51a65237ce6a202200515c521c08a17138a26cb08e3c6ec5a48f74cc65ba441ef0edd8d0acdb58d66",
+ "url": "bin/madoka-supermini_esp32c3-1.16.0.bin",
+ "rollout": 0,
+ "notes": "Safer web server, no open hotspot before setup, owners told when a phone is added, smaller firmware",
+ "notes_sig": "3046022100e6c2968f9daa942adfb2e9cf5fed78556a4230585f66cc3b7c2b47db6880c9e1022100e4f1bcbbd51d90db0d601487ccb79a69d913586c9059368c59a359519bc1a140"
 }

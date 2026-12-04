@@ -1,11 +1,11 @@
 {
  "fw_id": "xiao_esp32c3",
- "version": "1.15.0",
- "size": 1718016,
- "sha256": "d5983b4a255cccae0cba04f9e4a4f8e0107853e38a798dbd7034eb4d7c75ea7b",
- "sig": "304402202b26e26c286b4925312b09062e48cac1279f11cc4ac9ea60009cca5917e78a940220074c5191e9e0d3ad08b90461b14547ce3dde486f5e33593c9567c5c99dd3a8d1",
- "url": "bin/madoka-xiao_esp32c3-1.15.0.bin",
- "rollout": 100,
- "notes": "Updates survive power cuts, the cloud works without the internet clock, and phone links work on one phone only.",
- "notes_sig": "304502202de15ccdeec2c43a61689bad0841e336032719221d7040761fa785d7e17980900221008b128906d65b84b69db5c6021ff21beebed8027d5af75ccd967f6ff1963e5a71"
+ "version": "1.16.0",
+ "size": 1699296,
+ "sha256": "486f7935687a4bcda4e5e5499a287f314b75d0815e6206c1aeb15cbaa2c82b91",
+ "sig": "3045022100eb523c9bd1da970595202c13c2c68fd102f2a8584849d64320ceefb456d5034802207e600bc2adbec54fd0c5d94d9dc9c28a8c97aa7d3717ac88d3e6966f13bb2f0e",
+ "url": "bin/madoka-xiao_esp32c3-1.16.0.bin",
+ "rollout": 0,
+ "notes": "Safer web server, no open hotspot before setup, owners told when a phone is added, smaller firmware",
+ "notes_sig": "304402203b8869354ec492b4cfa55ea628f84a33de98b67a7c98af3fc13400f14522601702206feefbdbb633166ab9502fbe4a3891ec41d722365348f15d15f5cc90792e424a"
 }
