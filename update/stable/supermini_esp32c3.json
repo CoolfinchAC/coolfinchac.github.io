@@ -5,7 +5,7 @@
  "sha256": "d152d0d76f6a2502acb68385d18946c6a2fdf01f2b389534f98182b73545f2de",
  "sig": "30440220274688a3d1124fc375d524943095a83a10a48a640754a5b3c5a51a65237ce6a202200515c521c08a17138a26cb08e3c6ec5a48f74cc65ba441ef0edd8d0acdb58d66",
  "url": "bin/madoka-supermini_esp32c3-1.16.0.bin",
- "rollout": 0,
+ "rollout": 100,
  "notes": "Safer web server, no open hotspot before setup, owners told when a phone is added, smaller firmware",
  "notes_sig": "3046022100e6c2968f9daa942adfb2e9cf5fed78556a4230585f66cc3b7c2b47db6880c9e1022100e4f1bcbbd51d90db0d601487ccb79a69d913586c9059368c59a359519bc1a140"
 }

@@ -5,7 +5,7 @@
  "sha256": "486f7935687a4bcda4e5e5499a287f314b75d0815e6206c1aeb15cbaa2c82b91",
  "sig": "3045022100eb523c9bd1da970595202c13c2c68fd102f2a8584849d64320ceefb456d5034802207e600bc2adbec54fd0c5d94d9dc9c28a8c97aa7d3717ac88d3e6966f13bb2f0e",
  "url": "bin/madoka-xiao_esp32c3-1.16.0.bin",
- "rollout": 0,
+ "rollout": 100,
  "notes": "Safer web server, no open hotspot before setup, owners told when a phone is added, smaller firmware",
  "notes_sig": "304402203b8869354ec492b4cfa55ea628f84a33de98b67a7c98af3fc13400f14522601702206feefbdbb633166ab9502fbe4a3891ec41d722365348f15d15f5cc90792e424a"
 }
